@@ -73,6 +73,19 @@ python -m streamlit run app.py
 
 Open `http://localhost:8501`.
 
+## Deploy to Streamlit Community Cloud
+
+1. Push this repository to GitHub, making sure `app.py`, `requirements.txt`, `data/`,
+   `models/`, `pages/`, `utils/`, and `assets/` are included.
+2. Sign in to [Streamlit Community Cloud](https://share.streamlit.io/) with GitHub and select
+   **Create app**.
+3. Choose this repository and branch, and set **Main file path** to `app.py`.
+4. In **Advanced settings**, choose Python 3.11, then deploy.
+
+The app loads its bundled dataset and prediction model from the repository, so no secrets or
+extra deployment configuration are needed. Add any future credentials through Streamlit's
+Secrets settings rather than committing them to the repository.
+
 ## Dataset
 
 The default dataset is in `data/student_performance.csv`. Detailed fields are listed in
